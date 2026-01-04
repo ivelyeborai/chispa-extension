@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup">
+    <div class="header">
+      <div class="logo">
+        <span class="logo-icon">&#128269;</span>
+        <span class="logo-text">ChispaSearch</span>
+      </div>
+      <button id="settingsBtn" class="icon-btn" title="Settings">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="3"></circle>
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+        </svg>
+      </button>
+    </div>
+
+    <div class="stats-bar">
+      <div class="stat">
+        <span class="stat-value" id="searchesToday">0</span>
+        <span class="stat-label">searches today</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-value" id="slopFiltered">0%</span>
+        <span class="stat-label">slop filtered</span>
+      </div>
+    </div>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search without the slop..." autofocus>
+      <button id="searchBtn" title="Search">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="5" y1="12" x2="19" y2="12"></line>
+          <polyline points="12 5 19 12 12 19"></polyline>
+        </svg>
+      </button>
+    </div>
+
+    <div class="hexad-hint" id="hexadHint">
+      <span class="hint-icon">&#9889;</span>
+      <span>Complex query? <a href="#" id="askHexad">Ask Hexad for 6 perspectives</a></span>
+    </div>
+
+    <div class="quick-links">
+      <a href="https://search.cognitivesovereignty.institute/stats" target="_blank" class="quick-link">
+        <span class="link-icon">&#128202;</span>
+        <span>Dashboard</span>
+      </a>
+      <a href="https://cognitivesovereignty.institute/alethe" target="_blank" class="quick-link">
+        <span class="link-icon">&#129504;</span>
+        <span>ALETHE</span>
+      </a>
+      <a href="https://cognitivesovereignty.institute/dlp" target="_blank" class="quick-link">
+        <span class="link-icon">&#128218;</span>
+        <span>DLP</span>
+      </a>
+      <a href="https://cognitivesovereignty.institute/hexad" target="_blank" class="quick-link">
+        <span class="link-icon">&#9889;</span>
+        <span>Hexad</span>
+      </a>
+    </div>
+
+    <div class="footer">
+      <span class="tagline">#FTP &mdash; For The People</span>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

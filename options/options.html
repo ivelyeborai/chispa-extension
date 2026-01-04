@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>ChispaSearch Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="options-page">
+    <div class="header">
+      <h1>&#128269; ChispaSearch Settings</h1>
+      <p class="subtitle">Customize your search experience</p>
+    </div>
+
+    <div class="section">
+      <h2>Search Behavior</h2>
+
+      <label class="toggle-option">
+        <input type="checkbox" id="hexadEnabled" checked>
+        <span class="toggle-slider"></span>
+        <span class="toggle-label">
+          <strong>Hexad Integration</strong>
+          <small>Offer 6 perspectives on complex queries</small>
+        </span>
+      </label>
+
+      <label class="toggle-option">
+        <input type="checkbox" id="showStats" checked>
+        <span class="toggle-slider"></span>
+        <span class="toggle-label">
+          <strong>Show Stats Badge</strong>
+          <small>Display daily search count on extension icon</small>
+        </span>
+      </label>
+    </div>
+
+    <div class="section">
+      <h2>Privacy &amp; Blocking</h2>
+
+      <label class="toggle-option">
+        <input type="checkbox" id="blockSlop">
+        <span class="toggle-slider"></span>
+        <span class="toggle-label">
+          <strong>Block Slop Domains</strong>
+          <small>Prevent loading of known low-quality sites</small>
+        </span>
+      </label>
+
+      <div class="blocked-domains" id="blockedDomains">
+        <p class="domains-label">Blocked domains:</p>
+        <div class="domain-list">
+          <span class="domain-tag">ehow.com</span>
+          <span class="domain-tag">wikihow.com</span>
+          <span class="domain-tag">answers.com</span>
+          <span class="domain-tag">pinterest.com</span>
+          <span class="domain-tag">quora.com</span>
+          <span class="domain-tag">buzzfeed.com</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Keyboard Shortcuts</h2>
+      <div class="shortcut-list">
+        <div class="shortcut">
+          <div class="shortcut-keys">
+            <kbd>cs</kbd> + <kbd>Tab</kbd>
+          </div>
+          <span>Search from address bar</span>
+        </div>
+        <div class="shortcut">
+          <div class="shortcut-keys">
+            <kbd>Right-click</kbd> &rarr; <kbd>Search ChispaSearch</kbd>
+          </div>
+          <span>Search selected text</span>
+        </div>
+        <div class="shortcut">
+          <div class="shortcut-keys">
+            <kbd>Right-click</kbd> &rarr; <kbd>Ask Hexad</kbd>
+          </div>
+          <span>Get 6 perspectives on selected text</span>
+        </div>
+        <div class="shortcut">
+          <div class="shortcut-keys">
+            <kbd>Ctrl</kbd> + <kbd>Enter</kbd>
+          </div>
+          <span>Send query to Hexad (from popup)</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Your Stats</h2>
+      <div class="stats-display">
+        <div class="stat-item">
+          <span class="stat-number" id="totalSearches">0</span>
+          <span class="stat-desc">Total Searches</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" id="slopFiltered">0</span>
+          <span class="stat-desc">Slop Results Filtered</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" id="daysUsed">0</span>
+          <span class="stat-desc">Days Active</span>
+        </div>
+      </div>
+      <button id="resetStats" class="btn-secondary">Reset Stats</button>
+    </div>
+
+    <div class="section">
+      <h2>Account</h2>
+      <div id="accountSection">
+        <p id="accountStatus">Not logged in</p>
+        <button id="loginBtn" class="btn-primary">Connect Account</button>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>About</h2>
+      <div class="about-info">
+        <p><strong>ChispaSearch Extension</strong></p>
+        <p>Search without the slop. Quality results, zero tracking.</p>
+        <p class="about-links">
+          <a href="https://cognitivesovereignty.institute" target="_blank">Website</a>
+          <span>&bull;</span>
+          <a href="https://cognitivesovereignty.institute/privacy" target="_blank">Privacy Policy</a>
+          <span>&bull;</span>
+          <a href="https://github.com/cognitivesovereignty/chispa-extension" target="_blank">Source Code</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="footer">
+      <span class="tagline">#FTP &mdash; For The People</span>
+      <span class="version">v1.0.0</span>
+    </div>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>

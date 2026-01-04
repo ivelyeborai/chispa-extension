@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build artifacts
+*.zip
+dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated files (keep PNGs, ignore SVGs used for generation)
+icons/*.svg
+icons/generate-icons.js
+
+# Logs
+*.log

@@ -1,0 +1,68 @@
+{
+  "manifest_version": 2,
+  "name": "ChispaSearch",
+  "version": "1.0.0",
+  "description": "Search without the slop. Quality results, zero tracking.",
+
+  "permissions": [
+    "storage",
+    "contextMenus",
+    "activeTab",
+    "https://search.cognitivesovereignty.institute/*",
+    "https://api.cognitivesovereignty.institute/*"
+  ],
+
+  "background": {
+    "scripts": ["background-firefox.js"],
+    "persistent": false
+  },
+
+  "browser_action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+
+  "options_ui": {
+    "page": "options/options.html",
+    "browser_style": false
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["https://search.cognitivesovereignty.institute/*"],
+      "js": ["content/content.js"],
+      "css": ["content/content.css"]
+    }
+  ],
+
+  "chrome_settings_overrides": {
+    "search_provider": {
+      "name": "ChispaSearch",
+      "keyword": "chispa",
+      "search_url": "https://search.cognitivesovereignty.institute/search?q={searchTerms}&src=ext",
+      "favicon_url": "https://search.cognitivesovereignty.institute/favicon.ico",
+      "is_default": true
+    }
+  },
+
+  "omnibox": {
+    "keyword": "cs"
+  },
+
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "chispa@cognitivesovereignty.institute",
+      "strict_min_version": "109.0"
+    }
+  }
+}
